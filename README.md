@@ -87,5 +87,14 @@ Through this project, I explored:
 - Exploring the CIFAR-10 dataset
 
 ---
+## Visual Results
 
+### Training Performance
+![Training History](training_history.png)
+
+### Confusion Matrix
+![Confusion Matrix](confusion_matrix.png)
+
+### Misclassified Images
+![Misclassified Images](misclassified_images.png)
 **Author:** [peyman]

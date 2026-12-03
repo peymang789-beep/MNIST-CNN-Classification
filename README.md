@@ -90,11 +90,11 @@ Through this project, I explored:
 ## Visual Results
 
 ### Training Performance
-![Training History 1](loss accuracy baseline)
-![Training History 2](loss accuracy cnn)
+![Training History 1](loss_accuracy_baseline.png)
+![Training History 2](loss_accuracy_cnn.png)
 
 ### Confusion Matrix
-![Confusion Matrix](confusion_matrix)
+![Confusion Matrix](confusion_matrix.png)
 
 ### Misclassified Images
 ![Misclassified Images](misclassified_images.png)

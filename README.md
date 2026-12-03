@@ -94,7 +94,7 @@ Through this project, I explored:
 ![Training History 2](loss accuracy cnn)
 
 ### Confusion Matrix
-![Confusion Matrix](confusion matrix)
+![Confusion Matrix](confusion_matrix)
 
 ### Misclassified Images
 ![Misclassified Images](misclassified_images.png)

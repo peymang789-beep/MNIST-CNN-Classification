@@ -89,8 +89,10 @@ Through this project, I explored:
 ---
 ## Visual Results
 
-### Training Performance
+### Training Performance of baseline
 ![Training History 1](loss_accuracy_baseline.png)
+
+### training performance if cnn
 ![Training History 2](loss_accuracy_cnn.png)
 
 ### Confusion Matrix
